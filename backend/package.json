@@ -1,0 +1,17 @@
+{
+  "name": "viva-screenshot-proxy",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^6.11.2",
+    "googleapis": "^166.0.0",
+    "helmet": "^6.2.0",
+    "node-cache": "^5.1.2",
+    "node-fetch": "^2.7.0"
+  }
+}
